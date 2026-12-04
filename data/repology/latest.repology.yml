@@ -90,6 +90,58 @@
     - sheila@vulpine.house
   licenses:
     - LGPL-2.0+
+- repo: alpine_3_21
+  subrepo: main
+  srcname: aspell
+  binname: aspell-utils
+  visiblename: aspell-utils
+  version: 0.60.8.1
+  origversion: 0.60.8.1-r0
+  status: outdated
+  summary: aspell misc utils
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: aspell
+  binname: aspell
+  visiblename: aspell
+  version: 0.60.8.1
+  origversion: 0.60.8.1-r0
+  status: outdated
+  summary: A spell checker designed to eventually replace Ispell
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: aspell
+  binname: aspell-compat
+  visiblename: aspell-compat
+  version: 0.60.8.1
+  origversion: 0.60.8.1-r0
+  status: outdated
+  summary: aspell compatibility scripts for ispell and unix spell
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: aspell
+  binname: aspell-dev
+  visiblename: aspell-dev
+  version: 0.60.8.1
+  origversion: 0.60.8.1-r0
+  status: outdated
+  summary: A spell checker designed to eventually replace Ispell (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
 - repo: aosc
   srcname: app-i18n/aspell
   binname: aspell
@@ -105,45 +157,6 @@
 - repo: alpine_3_20
   subrepo: main
   srcname: aspell
-  binname: aspell
-  visiblename: aspell
-  version: 0.60.8.1
-  origversion: 0.60.8.1-r0
-  status: outdated
-  summary: A spell checker designed to eventually replace Ispell
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: aspell
-  binname: aspell-compat
-  visiblename: aspell-compat
-  version: 0.60.8.1
-  origversion: 0.60.8.1-r0
-  status: outdated
-  summary: aspell compatibility scripts for ispell and unix spell
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: aspell
-  binname: aspell-dev
-  visiblename: aspell-dev
-  version: 0.60.8.1
-  origversion: 0.60.8.1-r0
-  status: outdated
-  summary: A spell checker designed to eventually replace Ispell (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: aspell
   binname: aspell-doc
   visiblename: aspell-doc
   version: 0.60.8.1
@@ -271,19 +284,17 @@
     - ncopa@alpinelinux.org
   licenses:
     - LGPL-2.1-or-later
-- repo: alpine_3_21
-  subrepo: main
+- repo: nix_stable_25_05
   srcname: aspell
-  binname: aspell-utils
-  visiblename: aspell-utils
+  visiblename: aspell
   version: 0.60.8.1
-  origversion: 0.60.8.1-r0
+  origversion: null
   status: outdated
-  summary: aspell misc utils
+  summary: Spell checker for many languages
   maintainers:
-    - ncopa@alpinelinux.org
+    - fallback-mnt-nix@repology
   licenses:
-    - LGPL-2.1-or-later
+    - LGPL-2.0-or-later
 - repo: alpine_3_22
   subrepo: main
   srcname: aspell
@@ -531,6 +542,17 @@
     - ncopa@alpinelinux.org
   licenses:
     - LGPL-2.1-or-later
+- repo: nix_stable_25_11
+  srcname: aspell
+  visiblename: aspell
+  version: 0.60.8.1
+  origversion: null
+  status: outdated
+  summary: Spell checker for many languages
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - LGPL-2.0-or-later
 - repo: alpine_3_24
   subrepo: main
   srcname: aspell
@@ -557,112 +579,117 @@
     - ncopa@alpinelinux.org
   licenses:
     - LGPL-2.1-or-later
-- repo: apertis_v2026
-  subrepo: v2026/target
+- repo: alpine_edge
+  subrepo: main
+  srcname: aspell
+  binname: aspell
+  visiblename: aspell
+  version: 0.60.8.2
+  origversion: 0.60.8.2-r0
+  status: outdated
+  summary: A spell checker designed to eventually replace Ispell
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: aspell
+  binname: aspell-compat
+  visiblename: aspell-compat
+  version: 0.60.8.2
+  origversion: 0.60.8.2-r0
+  status: outdated
+  summary: aspell compatibility scripts for ispell and unix spell
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: aspell
+  binname: aspell-dev
+  visiblename: aspell-dev
+  version: 0.60.8.2
+  origversion: 0.60.8.2-r0
+  status: outdated
+  summary: A spell checker designed to eventually replace Ispell (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: aspell
+  binname: aspell-doc
+  visiblename: aspell-doc
+  version: 0.60.8.2
+  origversion: 0.60.8.2-r0
+  status: outdated
+  summary: A spell checker designed to eventually replace Ispell (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: aspell
+  binname: aspell-lang
+  visiblename: aspell-lang
+  version: 0.60.8.2
+  origversion: 0.60.8.2-r0
+  status: outdated
+  summary: Languages for package aspell
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: aspell
+  binname: aspell-libs
+  visiblename: aspell-libs
+  version: 0.60.8.2
+  origversion: 0.60.8.2-r0
+  status: outdated
+  summary: A spell checker designed to eventually replace Ispell (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: aspell
+  binname: aspell-utils
+  visiblename: aspell-utils
+  version: 0.60.8.2
+  origversion: 0.60.8.2-r0
+  status: outdated
+  summary: aspell misc utils
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alt_p11
   srcname: aspell
   binnames:
     - aspell
-    - aspell-doc
-    - libaspell15
-    - libaspell-dev
-    - libpspell-dev
+    - aspell-debuginfo
+    - aspell-ispell
+    - libaspell
+    - libaspell-debuginfo
+    - libaspell-devel
   visiblename: aspell
-  version: 0.60.8.1
-  origversion: 0.60.8.1-4+apertis0
-  status: outdated
+  version: 0.60.8.3
+  origversion: 0.60.8.3-alt2
+  status: newest
+  summary: An Open Source interactive spelling checker program
   maintainers:
-    - agmartin@debian.org
-- repo: alpine_edge
-  subrepo: main
-  srcname: aspell
-  binname: aspell
-  visiblename: aspell
-  version: 0.60.8.2
-  origversion: 0.60.8.2-r0
-  status: outdated
-  summary: A spell checker designed to eventually replace Ispell
-  maintainers:
-    - ncopa@alpinelinux.org
+    - taf@altlinux.org
   licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: aspell
-  binname: aspell-compat
-  visiblename: aspell-compat
-  version: 0.60.8.2
-  origversion: 0.60.8.2-r0
-  status: outdated
-  summary: aspell compatibility scripts for ispell and unix spell
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: aspell
-  binname: aspell-dev
-  visiblename: aspell-dev
-  version: 0.60.8.2
-  origversion: 0.60.8.2-r0
-  status: outdated
-  summary: A spell checker designed to eventually replace Ispell (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: aspell
-  binname: aspell-doc
-  visiblename: aspell-doc
-  version: 0.60.8.2
-  origversion: 0.60.8.2-r0
-  status: outdated
-  summary: A spell checker designed to eventually replace Ispell (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: aspell
-  binname: aspell-lang
-  visiblename: aspell-lang
-  version: 0.60.8.2
-  origversion: 0.60.8.2-r0
-  status: outdated
-  summary: Languages for package aspell
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: aspell
-  binname: aspell-libs
-  visiblename: aspell-libs
-  version: 0.60.8.2
-  origversion: 0.60.8.2-r0
-  status: outdated
-  summary: A spell checker designed to eventually replace Ispell (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: aspell
-  binname: aspell-utils
-  visiblename: aspell-utils
-  version: 0.60.8.2
-  origversion: 0.60.8.2-r0
-  status: outdated
-  summary: aspell misc utils
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
+    - LGPL-2.1
+  categories:
+    - Text tools
 - repo: altsisyphus
   srcname: aspell
   binnames:
@@ -683,6 +710,21 @@
     - LGPL-2.1
   categories:
     - Text tools
+- repo: apertis_v2026
+  subrepo: v2026/target
+  srcname: aspell
+  binnames:
+    - aspell
+    - aspell-doc
+    - libaspell15
+    - libaspell-dev
+    - libpspell-dev
+  visiblename: aspell
+  version: 0.60.8.1
+  origversion: 0.60.8.1-4+apertis0
+  status: outdated
+  maintainers:
+    - agmartin@debian.org
 - repo: apertis_v2027
   subrepo: v2027dev1/target
   srcname: aspell
@@ -769,20 +811,6 @@
     - LGPL-2.0-or-later AND LGPL-2.1-only AND GPL-2.0-or-later AND BSD-2-Clause
   categories:
     - Unspecified
-- repo: cygwin
-  srcname: aspell
-  binname: libaspell-devel
-  visiblename: libaspell-devel
-  version: 0.60.8.3
-  origversion: 0.60.8.3-1
-  status: newest
-  summary: A spell checker designed to eventually replace Ispell (program and utilities)
-  maintainers:
-    - marco.atzeri@cygwin
-  licenses:
-    - LGPL-2.1-only
-  categories:
-    - Devel
 - repo: centos_stream_10
   subrepo: CRB
   srcname: aspell
@@ -955,6 +983,20 @@
     - Debug
 - repo: cygwin
   srcname: aspell
+  binname: libaspell-devel
+  visiblename: libaspell-devel
+  version: 0.60.8.3
+  origversion: 0.60.8.3-1
+  status: newest
+  summary: A spell checker designed to eventually replace Ispell (program and utilities)
+  maintainers:
+    - marco.atzeri@cygwin
+  licenses:
+    - LGPL-2.1-only
+  categories:
+    - Devel
+- repo: cygwin
+  srcname: aspell
   binname: libaspell15
   visiblename: libaspell15
   version: 0.60.8.3
@@ -1062,6 +1104,20 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-spell
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: aspell
+  binname: aspell
+  visiblename: aspell
+  version: 0.60.8.3
+  origversion: 0.60.8.3-1
+  status: newest
+  summary: A spell checker designed to eventually replace Ispell
+  licenses:
+    - LGPL-2.0-or-later
+    - LGPL-2.1-only
+    - GPL-2.0-or-later
+    - BSD-2-Clause
 - repo: fedora_40
   subrepo: updates
   srcname: aspell
@@ -1079,20 +1135,6 @@
     - LGPL-2.0-or-later AND LGPL-2.1-only AND GPL-2.0-or-later AND BSD-2-Clause
   categories:
     - Unspecified
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: aspell
-  binname: aspell
-  visiblename: aspell
-  version: 0.60.8.3
-  origversion: 0.60.8.3-1
-  status: newest
-  summary: A spell checker designed to eventually replace Ispell
-  licenses:
-    - LGPL-2.0-or-later
-    - LGPL-2.1-only
-    - GPL-2.0-or-later
-    - BSD-2-Clause
 - repo: fedora_41
   subrepo: release
   srcname: aspell
@@ -1188,7 +1230,7 @@
   binname: aspell
   visiblename: textproc/aspell
   version: 0.60.8.3
-  origversion: 0.60.8.3,1
+  origversion: 0.60.8.3_1,1
   status: newest
   summary: Spelling checker with better suggestion logic than ispell
   maintainers:
@@ -1324,23 +1366,6 @@
     - LGPL-2
   categories:
     - textproc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: aspell
-  binnames:
-    - aspell
-    - aspell-doc
-    - libaspell15
-    - libaspell-dev
-    - libpspell-dev
-  visiblename: aspell
-  version: 0.60.8.1
-  origversion: 0.60.8.1-4
-  status: outdated
-  maintainers:
-    - agmartin@debian.org
-  categories:
-    - text
 - repo: mageia_10
   subrepo: core/release
   srcname: aspell
@@ -1398,19 +1423,6 @@
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: aspell
-  binname: aspell
-  visiblename: aspell
-  version: 0.60.8.3
-  origversion: 0.60.8.3-1
-  status: newest
-  summary: A Free and Open Source spell checker (libraries)
-  licenses:
-    - spdx:LGPL-2.0-or-later AND LGPL-2.1-only AND GPL-2.0-or-later AND BSD-2-Clause
-  categories:
-    - libraries
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: aspell
   binname: aspell-devel
   visiblename: aspell-devel
   version: 0.60.8.3
@@ -1421,6 +1433,19 @@
     - spdx:LGPL-2.0-or-later AND LGPL-2.1-only AND GPL-2.0-or-later AND BSD-2-Clause
   categories:
     - development
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: aspell
+  binname: aspell
+  visiblename: aspell
+  version: 0.60.8.3
+  origversion: 0.60.8.3-1
+  status: newest
+  summary: A Free and Open Source spell checker (libraries)
+  licenses:
+    - spdx:LGPL-2.0-or-later AND LGPL-2.1-only AND GPL-2.0-or-later AND BSD-2-Clause
+  categories:
+    - libraries
 - repo: msys2_ucrt64
   srcname: mingw-w64-aspell
   binname: mingw-w64-ucrt-x86_64-aspell
@@ -1453,28 +1478,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - LGPL-2.0-or-later
-- repo: nix_stable_25_05
-  srcname: aspell
-  visiblename: aspell
-  version: 0.60.8.1
-  origversion: null
-  status: outdated
-  summary: Spell checker for many languages
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - LGPL-2.0-or-later
-- repo: nix_stable_25_11
-  srcname: aspell
-  visiblename: aspell
-  version: 0.60.8.1
-  origversion: null
-  status: outdated
-  summary: Spell checker for many languages
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - LGPL-2.0-or-later
 - repo: nix_stable_26_05
   srcname: aspell
   visiblename: aspell
@@ -1486,12 +1489,23 @@
     - fallback-mnt-nix@repology
   licenses:
     - LGPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: aspell
+  visiblename: aspell
+  version: 0.60.8.3
+  origversion: null
+  status: newest
+  summary: Spell checker for many languages
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - LGPL-2.0-or-later
 - repo: nix_unstable
   srcname: aspell
   visiblename: aspell
-  version: 0.60.8.2
+  version: 0.60.8.3
   origversion: null
-  status: outdated
+  status: newest
   summary: Spell checker for many languages
   maintainers:
     - fallback-mnt-nix@repology
@@ -1727,7 +1741,7 @@
     - aspell-manual
   visiblename: aspell
   version: 0.60.8.3
-  origversion: 0.60.8.3-1
+  origversion: 0.60.8.3-2
   status: newest
   summary: A Free and Open Source interactive spelling checker program
   maintainers:
@@ -1757,20 +1771,23 @@
     - GFDL-1.1-or-later AND SUSE-BSD-Mark-Modifications AND LGPL-2.1-only AND HPND
   categories:
     - Productivity/Text/Spell
-- repo: parabola
-  subrepo: extra
+- repo: parrot
+  subrepo: parrot/main
   srcname: aspell
-  binname: aspell
+  binnames:
+    - aspell
+    - aspell-doc
+    - libaspell15
+    - libaspell-dev
+    - libpspell-dev
   visiblename: aspell
-  version: 0.60.8.3
-  origversion: 0.60.8.3-1
-  status: newest
-  summary: A spell checker designed to eventually replace Ispell
-  licenses:
-    - LGPL-2.0-or-later
-    - LGPL-2.1-only
-    - GPL-2.0-or-later
-    - BSD-2-Clause
+  version: 0.60.8.1
+  origversion: 0.60.8.1-4
+  status: outdated
+  maintainers:
+    - agmartin@debian.org
+  categories:
+    - text
 - repo: parrot
   subrepo: parrot-updates/main
   srcname: aspell
@@ -1929,6 +1946,16 @@
     - LGPLv2.1+
   categories:
     - Text tools
+- repo: starkos
+  subrepo: main
+  srcname: aspell
+  visiblename: aspell
+  version: 0.60.8.3
+  origversion: 0.60.8.3-1
+  status: newest
+  summary: GNU aspell is a spell checker designed to replace ispell
+  maintainers:
+    - starkos@disroot.org
 - repo: scoop
   subrepo: main
   binname: aspell
@@ -1977,16 +2004,6 @@
     - alecbcs@spack
   licenses:
     - LGPL-2.1-or-later
-- repo: starkos
-  subrepo: main
-  srcname: aspell
-  visiblename: aspell
-  version: 0.60.8.3
-  origversion: 0.60.8.3-1
-  status: newest
-  summary: GNU aspell is a spell checker designed to replace ispell
-  maintainers:
-    - starkos@disroot.org
 - repo: t2
   srcname: aspell
   visiblename: aspell
@@ -2105,23 +2122,6 @@
     - libaspell-dev
     - libpspell-dev
   visiblename: aspell
-  version: 0.60.8.2
-  origversion: 0.60.8.2-5
-  status: outdated
-  maintainers:
-    - agmartin@debian.org
-  categories:
-    - text
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/main
-  srcname: aspell
-  binnames:
-    - aspell
-    - aspell-doc
-    - libaspell15
-    - libaspell-dev
-    - libpspell-dev
-  visiblename: aspell
   version: 0.60.8.3
   origversion: 0.60.8.3-1
   status: newest
@@ -2187,6 +2187,85 @@
   summary: free software spell checker
   licenses:
     - GNU Lesser General Public License, version 2.1 or later
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: aspell
+  binname: aspell
+  visiblename: aspell
+  version: 0.60.6.1
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: aspell
+  binname: aspell
+  visiblename: aspell
+  version: 0.60.8
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: amazon_1
+  subrepo: main
+  srcname: aspell
+  visiblename: aspell
+  version: 0.60.6
+  origversion: 12:0.60.6-12.7.amzn1
+  status: outdated
+  summary: Spell checker
+  licenses:
+    - LGPLv2 and LGPLv2+ and GPLv2+ and MIT
+  categories:
+    - Applications/Text
+  vulnerable: true
+- repo: amazon_2
+  srcname: aspell
+  visiblename: aspell
+  version: 0.60.6.1
+  origversion: 12:0.60.6.1-22.amzn2.0.1
+  status: outdated
+  summary: Spell checker
+  licenses:
+    - LGPLv2+ and LGPLv2 and GPLv2+ and BSD
+  categories:
+    - Applications/Text
+  vulnerable: true
+- repo: amazon_2
+  srcname: aspell
+  visiblename: aspell
+  version: 0.60.6.1
+  origversion: 12:0.60.6.1-22.amzn2
+  status: outdated
+  summary: Spell checker
+  licenses:
+    - LGPLv2+ and LGPLv2 and GPLv2+ and BSD
+  categories:
+    - Applications/Text
+  vulnerable: true
+- repo: amazon_2
+  srcname: aspell
+  visiblename: aspell
+  version: 0.60.6.1
+  origversion: 12:0.60.6.1-9.amzn2.0.1
+  status: outdated
+  summary: Spell checker
+  licenses:
+    - LGPLv2+ and LGPLv2 and GPLv2+ and BSD
+  categories:
+    - Applications/Text
+  vulnerable: true
+- repo: amazon_2
+  srcname: aspell
+  visiblename: aspell
+  version: 0.60.6.1
+  origversion: 12:0.60.6.1-9.amzn2
+  status: outdated
+  summary: Spell checker
+  licenses:
+    - LGPLv2+ and LGPLv2 and GPLv2+ and BSD
+  categories:
+    - Applications/Text
+  vulnerable: true
 - repo: aix_osp
   srcname: aspell
   visiblename: aspell
@@ -2235,10 +2314,10 @@
   subrepo: CRB
   srcname: aspell
   binnames:
-    - aspell
-    - aspell-devel
-    - aspell-debuginfo
     - aspell-debugsource
+    - aspell-debuginfo
+    - aspell-devel
+    - aspell
   visiblename: aspell
   version: 0.60.8
   origversion: 12:0.60.8-9.el9_8
@@ -2251,105 +2330,105 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: alpine_3_17
+- repo: alpine_3_18
+  subrepo: main
+  srcname: aspell
+  binname: aspell
+  visiblename: aspell
+  version: 0.60.8
+  origversion: 0.60.8-r5
+  status: outdated
+  summary: A spell checker designed to eventually replace Ispell
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: aspell
+  binname: aspell-compat
+  visiblename: aspell-compat
+  version: 0.60.8
+  origversion: 0.60.8-r5
+  status: outdated
+  summary: aspell compatibility scripts for ispell and unix spell
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_18
   subrepo: main
   srcname: aspell
   binname: aspell-dev
   visiblename: aspell-dev
   version: 0.60.8
-  origversion: 0.60.8-r2
+  origversion: 0.60.8-r5
   status: outdated
   summary: A spell checker designed to eventually replace Ispell (development files)
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
-    - LGPL-2.0-or-later
+    - LGPL-2.1-or-later
   vulnerable: true
-- repo: alpine_3_17
-  subrepo: main
-  srcname: aspell
-  binname: aspell-libs
-  visiblename: aspell-libs
-  version: 0.60.8
-  origversion: 0.60.8-r2
-  status: outdated
-  summary: A spell checker designed to eventually replace Ispell (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_17
+- repo: alpine_3_18
   subrepo: main
   srcname: aspell
   binname: aspell-doc
   visiblename: aspell-doc
   version: 0.60.8
-  origversion: 0.60.8-r2
+  origversion: 0.60.8-r5
   status: outdated
   summary: A spell checker designed to eventually replace Ispell (documentation)
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
-    - LGPL-2.0-or-later
+    - LGPL-2.1-or-later
   vulnerable: true
-- repo: alpine_3_17
-  subrepo: main
-  srcname: aspell
-  binname: aspell-compat
-  visiblename: aspell-compat
-  version: 0.60.8
-  origversion: 0.60.8-r2
-  status: outdated
-  summary: aspell compatibility scripts for ispell and unix spell
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: main
-  srcname: aspell
-  binname: aspell
-  visiblename: aspell
-  version: 0.60.8
-  origversion: 0.60.8-r2
-  status: outdated
-  summary: A spell checker designed to eventually replace Ispell
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: main
-  srcname: aspell
-  binname: aspell-utils
-  visiblename: aspell-utils
-  version: 0.60.8
-  origversion: 0.60.8-r2
-  status: outdated
-  summary: aspell misc utils
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_17
+- repo: alpine_3_18
   subrepo: main
   srcname: aspell
   binname: aspell-lang
   visiblename: aspell-lang
   version: 0.60.8
-  origversion: 0.60.8-r2
+  origversion: 0.60.8-r5
   status: outdated
   summary: Languages for package aspell
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
-    - LGPL-2.0-or-later
+    - LGPL-2.1-or-later
   vulnerable: true
 - repo: alpine_3_18
+  subrepo: main
+  srcname: aspell
+  binname: aspell-libs
+  visiblename: aspell-libs
+  version: 0.60.8
+  origversion: 0.60.8-r5
+  status: outdated
+  summary: A spell checker designed to eventually replace Ispell (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: aspell
+  binname: aspell-utils
+  visiblename: aspell-utils
+  version: 0.60.8
+  origversion: 0.60.8-r5
+  status: outdated
+  summary: aspell misc utils
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_19
   subrepo: main
   srcname: aspell
   binname: aspell
@@ -2363,7 +2442,7 @@
   licenses:
     - LGPL-2.1-or-later
   vulnerable: true
-- repo: alpine_3_18
+- repo: alpine_3_19
   subrepo: main
   srcname: aspell
   binname: aspell-compat
@@ -2377,7 +2456,7 @@
   licenses:
     - LGPL-2.1-or-later
   vulnerable: true
-- repo: alpine_3_18
+- repo: alpine_3_19
   subrepo: main
   srcname: aspell
   binname: aspell-dev
@@ -2391,143 +2470,45 @@
   licenses:
     - LGPL-2.1-or-later
   vulnerable: true
-- repo: amazon_2
+- repo: alpine_3_19
+  subrepo: main
   srcname: aspell
-  visiblename: aspell
-  version: 0.60.6.1
-  origversion: 12:0.60.6.1-22.amzn2
+  binname: aspell-doc
+  visiblename: aspell-doc
+  version: 0.60.8
+  origversion: 0.60.8-r5
   status: outdated
-  summary: Spell checker
+  summary: A spell checker designed to eventually replace Ispell (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
   licenses:
-    - LGPLv2+ and LGPLv2 and GPLv2+ and BSD
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: aspell
+  binname: aspell-lang
+  visiblename: aspell-lang
+  version: 0.60.8
+  origversion: 0.60.8-r5
+  status: outdated
+  summary: Languages for package aspell
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: npackd_stable
+  srcname: net.aspell.Aspell
+  binname: net.aspell.Aspell
+  visiblename: Aspell
+  version: 0.50.3.3.1
+  origversion: null
+  status: outdated
+  licenses:
+    - LGPLv2.1
   categories:
-    - Applications/Text
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: aspell
-  binname: aspell-doc
-  visiblename: aspell-doc
-  version: 0.60.8
-  origversion: 0.60.8-r5
-  status: outdated
-  summary: A spell checker designed to eventually replace Ispell (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: aspell
-  binname: aspell-lang
-  visiblename: aspell-lang
-  version: 0.60.8
-  origversion: 0.60.8-r5
-  status: outdated
-  summary: Languages for package aspell
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: aspell
-  binname: aspell-libs
-  visiblename: aspell-libs
-  version: 0.60.8
-  origversion: 0.60.8-r5
-  status: outdated
-  summary: A spell checker designed to eventually replace Ispell (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: aspell
-  binname: aspell-utils
-  visiblename: aspell-utils
-  version: 0.60.8
-  origversion: 0.60.8-r5
-  status: outdated
-  summary: aspell misc utils
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: aspell
-  binname: aspell
-  visiblename: aspell
-  version: 0.60.8
-  origversion: 0.60.8-r5
-  status: outdated
-  summary: A spell checker designed to eventually replace Ispell
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: aspell
-  binname: aspell-compat
-  visiblename: aspell-compat
-  version: 0.60.8
-  origversion: 0.60.8-r5
-  status: outdated
-  summary: aspell compatibility scripts for ispell and unix spell
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: aspell
-  binname: aspell-dev
-  visiblename: aspell-dev
-  version: 0.60.8
-  origversion: 0.60.8-r5
-  status: outdated
-  summary: A spell checker designed to eventually replace Ispell (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: aspell
-  binname: aspell-doc
-  visiblename: aspell-doc
-  version: 0.60.8
-  origversion: 0.60.8-r5
-  status: outdated
-  summary: A spell checker designed to eventually replace Ispell (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: aspell
-  binname: aspell-lang
-  visiblename: aspell-lang
-  version: 0.60.8
-  origversion: 0.60.8-r5
-  status: outdated
-  summary: Languages for package aspell
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
+    - Text
   vulnerable: true
 - repo: alpine_3_19
   subrepo: main
@@ -2573,18 +2554,6 @@
   maintainers:
     - agmartin@debian.org
   vulnerable: true
-- repo: amazon_2
-  srcname: aspell
-  visiblename: aspell
-  version: 0.60.6.1
-  origversion: 12:0.60.6.1-9.amzn2.0.1
-  status: outdated
-  summary: Spell checker
-  licenses:
-    - LGPLv2+ and LGPLv2 and GPLv2+ and BSD
-  categories:
-    - Applications/Text
-  vulnerable: true
 - repo: apertis_v2024
   subrepo: v2024/target
   srcname: aspell
@@ -2616,64 +2585,6 @@
   status: outdated
   maintainers:
     - agmartin@debian.org
-  vulnerable: true
-- repo: amazon_2
-  srcname: aspell
-  visiblename: aspell
-  version: 0.60.6.1
-  origversion: 12:0.60.6.1-9.amzn2
-  status: outdated
-  summary: Spell checker
-  licenses:
-    - LGPLv2+ and LGPLv2 and GPLv2+ and BSD
-  categories:
-    - Applications/Text
-  vulnerable: true
-- repo: alt_p11
-  srcname: aspell
-  binnames:
-    - aspell
-    - aspell-debuginfo
-    - aspell-ispell
-    - libaspell
-    - libaspell-debuginfo
-    - libaspell-devel
-  visiblename: aspell
-  version: 0.60.8
-  origversion: 0.60.8-alt2
-  status: outdated
-  summary: An Open Source interactive spelling checker program
-  maintainers:
-    - admsasha@altlinux.org
-  licenses:
-    - LGPL-2.1
-  categories:
-    - Text tools
-  vulnerable: true
-- repo: amazon_1
-  subrepo: main
-  srcname: aspell
-  visiblename: aspell
-  version: 0.60.6
-  origversion: 12:0.60.6-12.7.amzn1
-  status: outdated
-  summary: Spell checker
-  licenses:
-    - LGPLv2 and LGPLv2+ and GPLv2+ and MIT
-  categories:
-    - Applications/Text
-  vulnerable: true
-- repo: amazon_2
-  srcname: aspell
-  visiblename: aspell
-  version: 0.60.6.1
-  origversion: 12:0.60.6.1-22.amzn2.0.1
-  status: outdated
-  summary: Spell checker
-  licenses:
-    - LGPLv2+ and LGPLv2 and GPLv2+ and BSD
-  categories:
-    - Applications/Text
   vulnerable: true
 - repo: aur
   srcname: mingw-w64-aspell
@@ -2884,24 +2795,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: fedora_39
-  subrepo: release
-  srcname: aspell
-  binnames:
-    - aspell
-    - aspell-devel
-    - aspell-debuginfo
-    - aspell-debugsource
-  visiblename: aspell
-  version: 0.60.8
-  origversion: 12:0.60.8-12.fc39
-  status: outdated
-  summary: Spell checker
-  licenses:
-    - LGPL-2.0-or-later AND LGPL-2.1-only AND GPL-2.0-or-later AND BSD-2-Clause
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: fedora_40
   subrepo: release
   srcname: aspell
@@ -2925,7 +2818,7 @@
   binname: linux-c7-aspell
   visiblename: textproc/linux-c7-aspell
   version: 0.60.6.1
-  origversion: 0.60.6.1_1
+  origversion: 0.60.6.1_2
   status: legacy
   summary: Spelling checker with better logic than ispell (Linux CentOS 7.9.2009)
   maintainers:
@@ -2970,54 +2863,6 @@
   origversion: null
   status: legacy
   vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: aspell
-  binname: aspell
-  visiblename: aspell
-  version: 0.60.6.1
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: aspell
-  binname: aspell
-  visiblename: aspell
-  version: 0.60.8
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: npackd_stable
-  srcname: net.aspell.Aspell
-  binname: net.aspell.Aspell
-  visiblename: Aspell
-  version: 0.50.3.3.1
-  origversion: null
-  status: outdated
-  licenses:
-    - LGPLv2.1
-  categories:
-    - Text
-  vulnerable: true
-- repo: openkylin_1_0
-  subrepo: yangtze-proposed/main
-  srcname: aspell
-  binnames:
-    - aspell
-    - aspell-doc
-    - libaspell15
-    - libaspell-dev
-    - libpspell-dev
-  visiblename: aspell
-  version: 0.60.8
-  origversion: 0.60.8-ok2
-  status: outdated
-  maintainers:
-    - agmartin@debian.org
-  categories:
-    - text
-  vulnerable: true
 - repo: openeuler_20_03_lts_sp3
   srcname: aspell
   visiblename: aspell
@@ -3035,24 +2880,6 @@
   visiblename: aspell
   version: 0.60.6.1
   origversion: 12:0.60.6.1-29.oe2003sp4
-  status: outdated
-  summary: Spell checker
-  licenses:
-    - LGPLv2+ and LGPLv2 and GPLv2+ and BSD
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_22_03_lts_sp1
-  srcname: aspell
-  binnames:
-    - aspell
-    - aspell-devel
-    - aspell-help
-    - aspell-debuginfo
-    - aspell-debugsource
-  visiblename: aspell
-  version: 0.60.6.1
-  origversion: 12:0.60.6.1-29.oe2203sp1
   status: outdated
   summary: Spell checker
   licenses:
@@ -3078,16 +2905,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: pclinuxos
-  srcname: aspell
-  visiblename: aspell
-  version: 0.60.6.1
-  origversion: 0.60.6.1-13pclos2021
-  status: outdated
-  summary: A Free and Open Source interactive spelling checker program
-  categories:
-    - Text tools
-  vulnerable: true
 - repo: openeuler_22_03_lts_sp4
   srcname: aspell
   binnames:
@@ -3108,6 +2925,24 @@
   vulnerable: true
 - repo: openkylin_1_0
   subrepo: yangtze/main
+  srcname: aspell
+  binnames:
+    - aspell
+    - aspell-doc
+    - libaspell15
+    - libaspell-dev
+    - libpspell-dev
+  visiblename: aspell
+  version: 0.60.8
+  origversion: 0.60.8-ok2
+  status: outdated
+  maintainers:
+    - agmartin@debian.org
+  categories:
+    - text
+  vulnerable: true
+- repo: openkylin_1_0
+  subrepo: yangtze-proposed/main
   srcname: aspell
   binnames:
     - aspell
@@ -3168,23 +3003,15 @@
   categories:
     - text
   vulnerable: true
-- repo: pureos_amber
-  subrepo: amber/main
+- repo: pclinuxos
   srcname: aspell
-  binnames:
-    - aspell
-    - aspell-doc
-    - libaspell-dev
-    - libaspell15
-    - libpspell-dev
   visiblename: aspell
-  version: 0.60.7~20110707
-  origversion: 0.60.7~20110707-6+deb10u1
+  version: 0.60.6.1
+  origversion: 0.60.6.1-13pclos2021
   status: outdated
-  maintainers:
-    - agmartin@debian.org
+  summary: A Free and Open Source interactive spelling checker program
   categories:
-    - text
+    - Text tools
   vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
@@ -3323,6 +3150,96 @@
   maintainers:
     - volkerdi@slackware.com
   vulnerable: true
+- repo: slitaz_i486
+  srcname: aspell
+  binname: aspell
+  visiblename: aspell
+  version: 0.60.8
+  origversion: null
+  status: outdated
+  summary: GNU spell checker.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - LGPL2
+  categories:
+    - system-tools
+  vulnerable: true
+- repo: slitaz_i486
+  srcname: aspell
+  binname: aspell-dev
+  visiblename: aspell-dev
+  version: 0.60.8
+  origversion: null
+  status: outdated
+  summary: GNU spell checker. (development files)
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - LGPL2
+  categories:
+    - development
+  vulnerable: true
+- repo: slitaz_i486
+  srcname: aspell
+  binname: aspell-lang
+  visiblename: aspell-lang
+  version: 0.60.8
+  origversion: null
+  status: outdated
+  summary: GNU spell checker - localised messages.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - LGPL2
+  categories:
+    - localization
+  vulnerable: true
+- repo: slitaz_x86_64
+  srcname: aspell
+  binname: aspell
+  visiblename: aspell
+  version: 0.60.8
+  origversion: null
+  status: outdated
+  summary: GNU spell checker.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - LGPL2
+  categories:
+    - system-tools
+  vulnerable: true
+- repo: slitaz_x86_64
+  srcname: aspell
+  binname: aspell-dev
+  visiblename: aspell-dev
+  version: 0.60.8
+  origversion: null
+  status: outdated
+  summary: GNU spell checker. (development files)
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - LGPL2
+  categories:
+    - development
+  vulnerable: true
+- repo: slitaz_x86_64
+  srcname: aspell
+  binname: aspell-lang
+  visiblename: aspell-lang
+  version: 0.60.8
+  origversion: null
+  status: outdated
+  summary: GNU spell checker - localised messages.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - LGPL2
+  categories:
+    - localization
+  vulnerable: true
 - repo: ubi_8
   subrepo: appstream
   srcname: aspell
@@ -3431,24 +3348,6 @@
     - text
   vulnerable: true
 - repo: ubuntu_20_04
-  subrepo: focal-updates/main
-  srcname: aspell
-  binnames:
-    - aspell
-    - aspell-doc
-    - libaspell15
-    - libaspell-dev
-    - libpspell-dev
-  visiblename: aspell
-  version: 0.60.8
-  origversion: 0.60.8-1ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - text
-  vulnerable: true
-- repo: ubuntu_20_04
   subrepo: focal/main
   srcname: aspell
   binnames:
@@ -3463,6 +3362,24 @@
   status: outdated
   maintainers:
     - agmartin@debian.org
+  categories:
+    - text
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal-updates/main
+  srcname: aspell
+  binnames:
+    - aspell
+    - aspell-doc
+    - libaspell15
+    - libaspell-dev
+    - libpspell-dev
+  visiblename: aspell
+  version: 0.60.8
+  origversion: 0.60.8-1ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - text
   vulnerable: true
