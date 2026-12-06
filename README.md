@@ -46,18 +46,37 @@ Total: **57,339** lines of code across **208** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 6 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 1 | 0 | 11 | 0 | 0 | 7 |
-| 90d | 2026-09-06 | 1 | 0 | 11 | 0 | 1 | 20 |
-| last180d | 2026-06-08 | 1 | 0 | 11 | 1 | 1 | 20 |
-| 360d | 2025-12-10 | 2 | 0 | 11 | 1 | 5 | 34 |
-| last720d | 2024-12-15 | 2 | 1 | 12 | 7 | 13 | 37 |
+| 30d | 2026-11-06 | 0 | 0 | 5 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 1 | 0 | 11 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 1 | 0 | 11 | 0 | 1 | 0 |
+| last180d | 2026-06-09 | 1 | 0 | 11 | 1 | 1 | 0 |
+| 360d | 2025-12-11 | 2 | 0 | 11 | 1 | 5 | 0 |
+| last720d | 2024-12-16 | 2 | 1 | 12 | 7 | 13 | 37 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [aspell-0.60.8.3.tar.gz](https://github.com/GNUAspell/aspell/releases/download/rel-0.60.8.3/aspell-0.60.8.3.tar.gz) | 3.4 MiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **251** distros on [repology.org](https://repology.org/project/aspell). **56** are ✅ on the latest upstream release, **185** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.60.8.3` | ✅ latest |
+| Debian 14 | `0.60.8.3` | ✅ latest |
+| Debian 13 | `0.60.8.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.60.8.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.60.8.1` | ⚠️ outdated |
+| Arch | `0.60.8.3` | ✅ latest |
+| Homebrew | `0.60.8.3` | ✅ latest |
+| Fedora rawhide | `0.60.8.3` | ✅ latest |
+| Nix unstable | `0.60.8.3` | ✅ latest |
+| Void | `0.60.8.2` | ⚠️ outdated |
+| Alpine edge | `0.60.8.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.60.8.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +87,4 @@ Install metadata for aspell lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:26:30Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:53:06Z._
