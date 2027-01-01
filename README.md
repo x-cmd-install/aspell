@@ -36,22 +36,22 @@ Total: **57,339** lines of code across **208** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 281 · **Forks**: 64 · **Open issues**: 619 · **Contributors**: 13
+- **Stars**: 281 · **Forks**: 65 · **Open issues**: 619 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 23 · **Open PRs**: 26 · **Closed issues**: 459 · **Open issues**: 160 · **Commits**: 226
+- **Releases**: 7 · **Merged PRs**: 23 · **Open PRs**: 27 · **Closed issues**: 459 · **Open issues**: 160 · **Commits**: 226
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 10 | 0 | 1 | 0 |
-| 90d | 2026-10-02 | 1 | 0 | 13 | 0 | 1 | 8 |
-| last180d | 2026-07-04 | 1 | 0 | 13 | 1 | 2 | 20 |
-| 360d | 2026-01-05 | 2 | 0 | 13 | 1 | 6 | 25 |
-| last720d | 2025-01-10 | 2 | 1 | 14 | 6 | 14 | 37 |
+| 30d | 2026-12-02 | 0 | 0 | 4 | 0 | 1 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 10 | 0 | 1 | 0 |
+| 90d | 2026-10-03 | 1 | 0 | 14 | 0 | 1 | 8 |
+| last180d | 2026-07-05 | 1 | 0 | 14 | 1 | 2 | 20 |
+| 360d | 2026-01-06 | 2 | 0 | 14 | 1 | 6 | 25 |
+| last720d | 2025-01-11 | 2 | 1 | 15 | 6 | 14 | 37 |
 
 ## Release assets
 
@@ -68,4 +68,4 @@ Install metadata for aspell lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:21:26Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:57:17Z._
